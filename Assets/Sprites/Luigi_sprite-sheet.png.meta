@@ -1,0 +1,441 @@
+fileFormatVersion: 2
+guid: 99f50c8d2476d5b4ab9514e7a95f73ef
+timeCreated: 1459354092
+licenseType: Free
+TextureImporter:
+  fileIDToRecycleName:
+    21300000: luigi_spriteSheet_0
+    21300002: luigi_spriteSheet_1
+    21300004: luigi_spriteSheet_2
+    21300006: luigi_spriteSheet_3
+    21300008: luigi_spriteSheet_4
+    21300010: luigi_spriteSheet_5
+    21300012: luigi_spriteSheet_6
+    21300014: luigi_spriteSheet_7
+    21300016: luigi_spriteSheet_8
+    21300018: luigi_spriteSheet_9
+    21300020: luigi_spriteSheet_10
+    21300022: luigi_spriteSheet_11
+    21300024: luigi_spriteSheet_12
+    21300026: luigi_spriteSheet_13
+    21300028: luigi_spriteSheet_14
+    21300030: luigi_spriteSheet_15
+    21300032: luigi_spriteSheet_16
+    21300034: luigi_spriteSheet_17
+    21300036: luigi_spriteSheet_18
+    21300038: luigi_spriteSheet_19
+    21300040: luigi_spriteSheet_20
+    21300042: luigi_spriteSheet_21
+    21300044: luigi_spriteSheet_22
+    21300046: luigi_spriteSheet_23
+    21300048: luigi_spriteSheet_24
+    21300050: luigi_spriteSheet_25
+    21300052: luigi_spriteSheet_26
+    21300054: luigi_spriteSheet_27
+    21300056: luigi_spriteSheet_28
+    21300058: luigi_spriteSheet_29
+    21300060: luigi_spriteSheet_30
+    21300062: luigi_spriteSheet_31
+    21300064: luigi_spriteSheet_32
+    21300066: luigi_spriteSheet_33
+    21300068: luigi_spriteSheet_34
+  serializedVersion: 2
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    linearTexture: 0
+    correctGamma: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: .25
+    normalMapFilter: 0
+  isReadable: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 0
+  cubemapConvolution: 0
+  cubemapConvolutionSteps: 8
+  cubemapConvolutionExponent: 1.5
+  seamlessCubemap: 0
+  textureFormat: -3
+  maxTextureSize: 2048
+  textureSettings:
+    filterMode: -1
+    aniso: 16
+    mipBias: -1
+    wrapMode: 1
+  nPOTScale: 0
+  lightmap: 0
+  rGBM: 0
+  compressionQuality: 50
+  allowsAlphaSplitting: 0
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: .5, y: .5}
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spritePixelsToUnits: 100
+  alphaIsTransparency: 1
+  textureType: 8
+  buildTargetSettings: []
+  spriteSheet:
+    sprites:
+    - name: luigi_spriteSheet_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 442
+        width: 50
+        height: 70
+      alignment: 7
+      pivot: {x: .5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+    - name: luigi_spriteSheet_1
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 442
+        width: 50
+        height: 70
+      alignment: 7
+      pivot: {x: .5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+    - name: luigi_spriteSheet_2
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 442
+        width: 50
+        height: 70
+      alignment: 7
+      pivot: {x: .5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+    - name: luigi_spriteSheet_3
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 442
+        width: 50
+        height: 70
+      alignment: 7
+      pivot: {x: .5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+    - name: luigi_spriteSheet_4
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 442
+        width: 50
+        height: 70
+      alignment: 7
+      pivot: {x: .5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+    - name: luigi_spriteSheet_5
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 442
+        width: 50
+        height: 70
+      alignment: 7
+      pivot: {x: .5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+    - name: luigi_spriteSheet_6
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 442
+        width: 50
+        height: 70
+      alignment: 7
+      pivot: {x: .5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+    - name: luigi_spriteSheet_7
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 372
+        width: 50
+        height: 70
+      alignment: 7
+      pivot: {x: .5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+    - name: luigi_spriteSheet_8
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 372
+        width: 50
+        height: 70
+      alignment: 7
+      pivot: {x: .5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+    - name: luigi_spriteSheet_9
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 372
+        width: 50
+        height: 70
+      alignment: 7
+      pivot: {x: .5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+    - name: luigi_spriteSheet_10
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 372
+        width: 50
+        height: 70
+      alignment: 7
+      pivot: {x: .5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+    - name: luigi_spriteSheet_11
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 372
+        width: 50
+        height: 70
+      alignment: 7
+      pivot: {x: .5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+    - name: luigi_spriteSheet_12
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 372
+        width: 50
+        height: 70
+      alignment: 7
+      pivot: {x: .5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+    - name: luigi_spriteSheet_13
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 372
+        width: 50
+        height: 70
+      alignment: 7
+      pivot: {x: .5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+    - name: luigi_spriteSheet_14
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 302
+        width: 50
+        height: 70
+      alignment: 7
+      pivot: {x: .5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+    - name: luigi_spriteSheet_15
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 302
+        width: 50
+        height: 70
+      alignment: 7
+      pivot: {x: .5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+    - name: luigi_spriteSheet_16
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 302
+        width: 50
+        height: 70
+      alignment: 7
+      pivot: {x: .5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+    - name: luigi_spriteSheet_17
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 302
+        width: 50
+        height: 70
+      alignment: 7
+      pivot: {x: .5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+    - name: luigi_spriteSheet_18
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 302
+        width: 50
+        height: 70
+      alignment: 7
+      pivot: {x: .5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+    - name: luigi_spriteSheet_19
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 232
+        width: 50
+        height: 70
+      alignment: 7
+      pivot: {x: .5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+    - name: luigi_spriteSheet_20
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 232
+        width: 50
+        height: 70
+      alignment: 7
+      pivot: {x: .5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+    - name: luigi_spriteSheet_21
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 232
+        width: 50
+        height: 70
+      alignment: 7
+      pivot: {x: .5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+    - name: luigi_spriteSheet_22
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 232
+        width: 50
+        height: 70
+      alignment: 7
+      pivot: {x: .5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+    - name: luigi_spriteSheet_23
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 232
+        width: 50
+        height: 70
+      alignment: 7
+      pivot: {x: .5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+    - name: luigi_spriteSheet_24
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 232
+        width: 50
+        height: 70
+      alignment: 7
+      pivot: {x: .5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+    - name: luigi_spriteSheet_25
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 232
+        width: 50
+        height: 70
+      alignment: 7
+      pivot: {x: .5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+    - name: luigi_spriteSheet_26
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 162
+        width: 50
+        height: 70
+      alignment: 7
+      pivot: {x: .5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+    - name: luigi_spriteSheet_27
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 162
+        width: 50
+        height: 70
+      alignment: 7
+      pivot: {x: .5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+    - name: luigi_spriteSheet_28
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 162
+        width: 50
+        height: 70
+      alignment: 7
+      pivot: {x: .5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+    - name: luigi_spriteSheet_29
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 162
+        width: 50
+        height: 70
+      alignment: 7
+      pivot: {x: .5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+    - name: luigi_spriteSheet_30
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 162
+        width: 50
+        height: 70
+      alignment: 7
+      pivot: {x: .5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+    - name: luigi_spriteSheet_31
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 162
+        width: 50
+        height: 70
+      alignment: 7
+      pivot: {x: .5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+    - name: luigi_spriteSheet_32
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 92
+        width: 50
+        height: 70
+      alignment: 7
+      pivot: {x: .5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+    - name: luigi_spriteSheet_33
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 92
+        width: 50
+        height: 70
+      alignment: 7
+      pivot: {x: .5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+    - name: luigi_spriteSheet_34
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 92
+        width: 50
+        height: 70
+      alignment: 7
+      pivot: {x: .5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+  spritePackingTag: 
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

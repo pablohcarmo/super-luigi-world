@@ -1,0 +1,2018 @@
+fileFormatVersion: 2
+guid: 802cb17088013d24c8d1c9fc3c7d8415
+timeCreated: 1464303614
+licenseType: Free
+TextureImporter:
+  fileIDToRecycleName:
+    21300000: SNES - Super Mario World - Tileset_0
+    21300002: SNES - Super Mario World - Tileset_1
+    21300004: SNES - Super Mario World - Tileset_2
+    21300006: SNES - Super Mario World - Tileset_3
+    21300008: SNES - Super Mario World - Tileset_4
+    21300010: SNES - Super Mario World - Tileset_5
+    21300012: SNES - Super Mario World - Tileset_6
+    21300014: SNES - Super Mario World - Tileset_7
+    21300016: SNES - Super Mario World - Tileset_8
+    21300018: SNES - Super Mario World - Tileset_9
+    21300020: SNES - Super Mario World - Tileset_10
+    21300022: SNES - Super Mario World - Tileset_11
+    21300024: SNES - Super Mario World - Tileset_12
+    21300026: SNES - Super Mario World - Tileset_13
+    21300028: SNES - Super Mario World - Tileset_14
+    21300030: SNES - Super Mario World - Tileset_15
+    21300032: SNES - Super Mario World - Tileset_16
+    21300034: SNES - Super Mario World - Tileset_17
+    21300036: SNES - Super Mario World - Tileset_18
+    21300038: SNES - Super Mario World - Tileset_19
+    21300040: SNES - Super Mario World - Tileset_20
+    21300042: SNES - Super Mario World - Tileset_21
+    21300044: SNES - Super Mario World - Tileset_22
+    21300046: SNES - Super Mario World - Tileset_23
+    21300048: SNES - Super Mario World - Tileset_24
+    21300050: SNES - Super Mario World - Tileset_25
+    21300052: SNES - Super Mario World - Tileset_26
+    21300054: SNES - Super Mario World - Tileset_27
+    21300056: SNES - Super Mario World - Tileset_28
+    21300058: SNES - Super Mario World - Tileset_29
+    21300060: SNES - Super Mario World - Tileset_30
+    21300062: SNES - Super Mario World - Tileset_31
+    21300064: SNES - Super Mario World - Tileset_32
+    21300066: SNES - Super Mario World - Tileset_33
+    21300068: SNES - Super Mario World - Tileset_34
+    21300070: SNES - Super Mario World - Tileset_35
+    21300072: SNES - Super Mario World - Tileset_36
+    21300074: SNES - Super Mario World - Tileset_37
+    21300076: SNES - Super Mario World - Tileset_38
+    21300078: SNES - Super Mario World - Tileset_39
+    21300080: SNES - Super Mario World - Tileset_40
+    21300082: SNES - Super Mario World - Tileset_41
+    21300084: SNES - Super Mario World - Tileset_42
+    21300086: SNES - Super Mario World - Tileset_43
+    21300088: SNES - Super Mario World - Tileset_44
+    21300090: SNES - Super Mario World - Tileset_45
+    21300092: SNES - Super Mario World - Tileset_46
+    21300094: SNES - Super Mario World - Tileset_47
+    21300096: SNES - Super Mario World - Tileset_48
+    21300098: SNES - Super Mario World - Tileset_49
+    21300100: SNES - Super Mario World - Tileset_50
+    21300102: SNES - Super Mario World - Tileset_51
+    21300104: SNES - Super Mario World - Tileset_52
+    21300106: SNES - Super Mario World - Tileset_53
+    21300108: SNES - Super Mario World - Tileset_54
+    21300110: SNES - Super Mario World - Tileset_55
+    21300112: SNES - Super Mario World - Tileset_56
+    21300114: SNES - Super Mario World - Tileset_57
+    21300116: SNES - Super Mario World - Tileset_58
+    21300118: SNES - Super Mario World - Tileset_59
+    21300120: SNES - Super Mario World - Tileset_60
+    21300122: SNES - Super Mario World - Tileset_61
+    21300124: SNES - Super Mario World - Tileset_62
+    21300126: SNES - Super Mario World - Tileset_63
+    21300128: SNES - Super Mario World - Tileset_64
+    21300130: SNES - Super Mario World - Tileset_65
+    21300132: SNES - Super Mario World - Tileset_66
+    21300134: SNES - Super Mario World - Tileset_67
+    21300136: SNES - Super Mario World - Tileset_68
+    21300138: SNES - Super Mario World - Tileset_69
+    21300140: SNES - Super Mario World - Tileset_70
+    21300142: SNES - Super Mario World - Tileset_71
+    21300144: SNES - Super Mario World - Tileset_72
+    21300146: SNES - Super Mario World - Tileset_73
+    21300148: SNES - Super Mario World - Tileset_74
+    21300150: SNES - Super Mario World - Tileset_75
+    21300152: SNES - Super Mario World - Tileset_76
+    21300154: SNES - Super Mario World - Tileset_77
+    21300156: SNES - Super Mario World - Tileset_78
+    21300158: SNES - Super Mario World - Tileset_79
+    21300160: SNES - Super Mario World - Tileset_80
+    21300162: SNES - Super Mario World - Tileset_81
+    21300164: SNES - Super Mario World - Tileset_82
+    21300166: SNES - Super Mario World - Tileset_83
+    21300168: SNES - Super Mario World - Tileset_84
+    21300170: SNES - Super Mario World - Tileset_85
+    21300172: SNES - Super Mario World - Tileset_86
+    21300174: SNES - Super Mario World - Tileset_87
+    21300176: SNES - Super Mario World - Tileset_88
+    21300178: SNES - Super Mario World - Tileset_89
+    21300180: SNES - Super Mario World - Tileset_90
+    21300182: SNES - Super Mario World - Tileset_91
+    21300184: SNES - Super Mario World - Tileset_92
+    21300186: SNES - Super Mario World - Tileset_93
+    21300188: SNES - Super Mario World - Tileset_94
+    21300190: SNES - Super Mario World - Tileset_95
+    21300192: SNES - Super Mario World - Tileset_96
+    21300194: SNES - Super Mario World - Tileset_97
+    21300196: SNES - Super Mario World - Tileset_98
+    21300198: SNES - Super Mario World - Tileset_99
+    21300200: SNES - Super Mario World - Tileset_100
+    21300202: SNES - Super Mario World - Tileset_101
+    21300204: SNES - Super Mario World - Tileset_102
+    21300206: SNES - Super Mario World - Tileset_103
+    21300208: SNES - Super Mario World - Tileset_104
+    21300210: SNES - Super Mario World - Tileset_105
+    21300212: SNES - Super Mario World - Tileset_106
+    21300214: SNES - Super Mario World - Tileset_107
+    21300216: SNES - Super Mario World - Tileset_108
+    21300218: SNES - Super Mario World - Tileset_109
+    21300220: SNES - Super Mario World - Tileset_110
+    21300222: SNES - Super Mario World - Tileset_111
+    21300224: SNES - Super Mario World - Tileset_112
+    21300226: SNES - Super Mario World - Tileset_113
+    21300228: SNES - Super Mario World - Tileset_114
+    21300230: SNES - Super Mario World - Tileset_115
+    21300232: SNES - Super Mario World - Tileset_116
+    21300234: SNES - Super Mario World - Tileset_117
+    21300236: SNES - Super Mario World - Tileset_118
+    21300238: SNES - Super Mario World - Tileset_119
+    21300240: SNES - Super Mario World - Tileset_120
+    21300242: SNES - Super Mario World - Tileset_121
+    21300244: SNES - Super Mario World - Tileset_122
+    21300246: SNES - Super Mario World - Tileset_123
+    21300248: SNES - Super Mario World - Tileset_124
+    21300250: SNES - Super Mario World - Tileset_125
+    21300252: SNES - Super Mario World - Tileset_126
+    21300254: SNES - Super Mario World - Tileset_127
+    21300256: SNES - Super Mario World - Tileset_128
+    21300258: SNES - Super Mario World - Tileset_129
+    21300260: SNES - Super Mario World - Tileset_130
+    21300262: SNES - Super Mario World - Tileset_131
+    21300264: SNES - Super Mario World - Tileset_132
+    21300266: SNES - Super Mario World - Tileset_133
+    21300268: SNES - Super Mario World - Tileset_134
+    21300270: SNES - Super Mario World - Tileset_135
+    21300272: SNES - Super Mario World - Tileset_136
+    21300274: SNES - Super Mario World - Tileset_137
+    21300276: SNES - Super Mario World - Tileset_138
+    21300278: SNES - Super Mario World - Tileset_139
+    21300280: SNES - Super Mario World - Tileset_140
+    21300282: SNES - Super Mario World - Tileset_141
+    21300284: SNES - Super Mario World - Tileset_142
+    21300286: SNES - Super Mario World - Tileset_143
+    21300288: SNES - Super Mario World - Tileset_144
+    21300290: SNES - Super Mario World - Tileset_145
+    21300292: SNES - Super Mario World - Tileset_146
+    21300294: SNES - Super Mario World - Tileset_147
+    21300296: SNES - Super Mario World - Tileset_148
+    21300298: SNES - Super Mario World - Tileset_149
+    21300300: SNES - Super Mario World - Tileset_150
+    21300302: SNES - Super Mario World - Tileset_151
+    21300304: SNES - Super Mario World - Tileset_152
+    21300306: SNES - Super Mario World - Tileset_153
+    21300308: SNES - Super Mario World - Tileset_154
+    21300310: SNES - Super Mario World - Tileset_155
+    21300312: SNES - Super Mario World - Tileset_156
+    21300314: SNES - Super Mario World - Tileset_157
+    21300316: SNES - Super Mario World - Tileset_158
+    21300318: SNES - Super Mario World - Tileset_159
+    21300320: SNES - Super Mario World - Tileset_160
+    21300322: SNES - Super Mario World - Tileset_161
+    21300324: SNES - Super Mario World - Tileset_162
+    21300326: SNES - Super Mario World - Tileset_163
+    21300328: SNES - Super Mario World - Tileset_164
+    21300330: SNES - Super Mario World - Tileset_165
+    21300332: SNES - Super Mario World - Tileset_166
+    21300334: SNES - Super Mario World - Tileset_167
+    21300336: SNES - Super Mario World - Tileset_168
+    21300338: SNES - Super Mario World - Tileset_169
+    21300340: SNES - Super Mario World - Tileset_170
+    21300342: SNES - Super Mario World - Tileset_171
+    21300344: SNES - Super Mario World - Tileset_172
+    21300346: SNES - Super Mario World - Tileset_173
+    21300348: SNES - Super Mario World - Tileset_174
+    21300350: SNES - Super Mario World - Tileset_175
+    21300352: SNES - Super Mario World - Tileset_176
+    21300354: SNES - Super Mario World - Tileset_177
+    21300356: SNES - Super Mario World - Tileset_178
+    21300358: SNES - Super Mario World - Tileset_179
+    21300360: SNES - Super Mario World - Tileset_180
+    21300362: SNES - Super Mario World - Tileset_181
+    21300364: SNES - Super Mario World - Tileset_182
+    21300366: SNES - Super Mario World - Tileset_183
+    21300368: SNES - Super Mario World - Tileset_184
+    21300370: SNES - Super Mario World - Tileset_185
+    21300372: SNES - Super Mario World - Tileset_186
+    21300374: SNES - Super Mario World - Tileset_187
+    21300376: SNES - Super Mario World - Tileset_188
+    21300378: SNES - Super Mario World - Tileset_189
+    21300380: SNES - Super Mario World - Tileset_190
+    21300382: SNES - Super Mario World - Tileset_191
+    21300384: SNES - Super Mario World - Tileset_192
+    21300386: SNES - Super Mario World - Tileset_193
+    21300388: SNES - Super Mario World - Tileset_194
+    21300390: SNES - Super Mario World - Tileset_195
+    21300392: SNES - Super Mario World - Tileset_196
+    21300394: SNES - Super Mario World - Tileset_197
+    21300396: SNES - Super Mario World - Tileset_198
+    21300398: SNES - Super Mario World - Tileset_199
+    21300400: SNES - Super Mario World - Tileset_200
+    21300402: SNES - Super Mario World - Tileset_201
+    21300404: SNES - Super Mario World - Tileset_202
+    21300406: SNES - Super Mario World - Tileset_203
+    21300408: SNES - Super Mario World - Tileset_204
+    21300410: SNES - Super Mario World - Tileset_205
+    21300412: SNES - Super Mario World - Tileset_206
+    21300414: SNES - Super Mario World - Tileset_207
+    21300416: SNES - Super Mario World - Tileset_208
+    21300418: SNES - Super Mario World - Tileset_209
+    21300420: SNES - Super Mario World - Tileset_210
+    21300422: SNES - Super Mario World - Tileset_211
+    21300424: SNES - Super Mario World - Tileset_212
+    21300426: SNES - Super Mario World - Tileset_213
+    21300428: SNES - Super Mario World - Tileset_214
+    21300430: SNES - Super Mario World - Tileset_215
+    21300432: SNES - Super Mario World - Tileset_216
+    21300434: SNES - Super Mario World - Tileset_217
+    21300436: SNES - Super Mario World - Tileset_218
+    21300438: SNES - Super Mario World - Tileset_219
+    21300440: SNES - Super Mario World - Tileset_220
+    21300442: SNES - Super Mario World - Tileset_221
+    21300444: SNES - Super Mario World - Tileset_222
+    21300446: SNES - Super Mario World - Tileset_223
+    21300448: SNES - Super Mario World - Tileset_224
+    21300450: SNES - Super Mario World - Tileset_225
+    21300452: SNES - Super Mario World - Tileset_226
+    21300454: SNES - Super Mario World - Tileset_227
+    21300456: SNES - Super Mario World - Tileset_228
+    21300458: SNES - Super Mario World - Tileset_229
+    21300460: SNES - Super Mario World - Tileset_230
+    21300462: SNES - Super Mario World - Tileset_231
+    21300464: SNES - Super Mario World - Tileset_232
+    21300466: SNES - Super Mario World - Tileset_233
+    21300468: SNES - Super Mario World - Tileset_234
+    21300470: SNES - Super Mario World - Tileset_235
+    21300472: SNES - Super Mario World - Tileset_236
+    21300474: SNES - Super Mario World - Tileset_237
+    21300476: SNES - Super Mario World - Tileset_238
+    21300478: SNES - Super Mario World - Tileset_239
+    21300480: SNES - Super Mario World - Tileset_240
+    21300482: SNES - Super Mario World - Tileset_241
+    21300484: SNES - Super Mario World - Tileset_242
+    21300486: SNES - Super Mario World - Tileset_243
+    21300488: SNES - Super Mario World - Tileset_244
+    21300490: SNES - Super Mario World - Tileset_245
+    21300492: SNES - Super Mario World - Tileset_246
+    21300494: SNES - Super Mario World - Tileset_247
+    21300496: SNES - Super Mario World - Tileset_248
+    21300498: SNES - Super Mario World - Tileset_249
+    21300500: SNES - Super Mario World - Tileset_250
+    21300502: SNES - Super Mario World - Tileset_251
+    21300504: SNES - Super Mario World - Tileset_252
+    21300506: SNES - Super Mario World - Tileset_253
+    21300508: SNES - Super Mario World - Tileset_254
+    21300510: SNES - Super Mario World - Tileset_255
+    21300512: SNES - Super Mario World - Tileset_256
+    21300514: SNES - Super Mario World - Tileset_257
+    21300516: SNES - Super Mario World - Tileset_258
+    21300518: SNES - Super Mario World - Tileset_259
+    21300520: SNES - Super Mario World - Tileset_260
+    21300522: SNES - Super Mario World - Tileset_261
+    21300524: SNES - Super Mario World - Tileset_262
+    21300526: SNES - Super Mario World - Tileset_263
+    21300528: SNES - Super Mario World - Tileset_264
+    21300530: SNES - Super Mario World - Tileset_265
+    21300532: SNES - Super Mario World - Tileset_266
+    21300534: SNES - Super Mario World - Tileset_267
+    21300536: SNES - Super Mario World - Tileset_268
+    21300538: SNES - Super Mario World - Tileset_269
+    21300540: SNES - Super Mario World - Tileset_270
+    21300542: SNES - Super Mario World - Tileset_271
+    21300544: SNES - Super Mario World - Tileset_272
+    21300546: SNES - Super Mario World - Tileset_273
+    21300548: SNES - Super Mario World - Tileset_274
+    21300550: SNES - Super Mario World - Tileset_275
+    21300552: SNES - Super Mario World - Tileset_276
+    21300554: SNES - Super Mario World - Tileset_277
+    21300556: SNES - Super Mario World - Tileset_278
+    21300558: SNES - Super Mario World - Tileset_279
+    21300560: SNES - Super Mario World - Tileset_280
+    21300562: SNES - Super Mario World - Tileset_281
+    21300564: SNES - Super Mario World - Tileset_282
+    21300566: SNES - Super Mario World - Tileset_283
+    21300568: SNES - Super Mario World - Tileset_284
+    21300570: SNES - Super Mario World - Tileset_285
+    21300572: SNES - Super Mario World - Tileset_286
+    21300574: SNES - Super Mario World - Tileset_287
+    21300576: SNES - Super Mario World - Tileset_288
+    21300578: SNES - Super Mario World - Tileset_289
+    21300580: SNES - Super Mario World - Tileset_290
+    21300582: SNES - Super Mario World - Tileset_291
+    21300584: SNES - Super Mario World - Tileset_292
+    21300586: SNES - Super Mario World - Tileset_293
+    21300588: SNES - Super Mario World - Tileset_294
+    21300590: SNES - Super Mario World - Tileset_295
+    21300592: SNES - Super Mario World - Tileset_296
+    21300594: SNES - Super Mario World - Tileset_297
+    21300596: SNES - Super Mario World - Tileset_298
+    21300598: SNES - Super Mario World - Tileset_299
+    21300600: SNES - Super Mario World - Tileset_300
+    21300602: SNES - Super Mario World - Tileset_301
+    21300604: SNES - Super Mario World - Tileset_302
+    21300606: SNES - Super Mario World - Tileset_303
+    21300608: SNES - Super Mario World - Tileset_304
+    21300610: SNES - Super Mario World - Tileset_305
+    21300612: SNES - Super Mario World - Tileset_306
+    21300614: SNES - Super Mario World - Tileset_307
+    21300616: SNES - Super Mario World - Tileset_308
+    21300618: SNES - Super Mario World - Tileset_309
+    21300620: SNES - Super Mario World - Tileset_310
+    21300622: SNES - Super Mario World - Tileset_311
+    21300624: SNES - Super Mario World - Tileset_312
+    21300626: SNES - Super Mario World - Tileset_313
+    21300628: SNES - Super Mario World - Tileset_314
+    21300630: SNES - Super Mario World - Tileset_315
+    21300632: SNES - Super Mario World - Tileset_316
+    21300634: SNES - Super Mario World - Tileset_317
+    21300636: SNES - Super Mario World - Tileset_318
+    21300638: SNES - Super Mario World - Tileset_319
+    21300640: SNES - Super Mario World - Tileset_320
+    21300642: SNES - Super Mario World - Tileset_321
+    21300644: SNES - Super Mario World - Tileset_322
+    21300646: SNES - Super Mario World - Tileset_323
+    21300648: SNES - Super Mario World - Tileset_324
+    21300650: SNES - Super Mario World - Tileset_325
+    21300652: SNES - Super Mario World - Tileset_326
+    21300654: SNES - Super Mario World - Tileset_327
+    21300656: SNES - Super Mario World - Tileset_328
+    21300658: SNES - Super Mario World - Tileset_329
+    21300660: SNES - Super Mario World - Tileset_330
+    21300662: SNES - Super Mario World - Tileset_331
+    21300664: SNES - Super Mario World - Tileset_332
+    21300666: SNES - Super Mario World - Tileset_333
+    21300668: SNES - Super Mario World - Tileset_334
+    21300670: SNES - Super Mario World - Tileset_335
+    21300672: SNES - Super Mario World - Tileset_336
+    21300674: SNES - Super Mario World - Tileset_337
+    21300676: SNES - Super Mario World - Tileset_338
+    21300678: SNES - Super Mario World - Tileset_339
+    21300680: SNES - Super Mario World - Tileset_340
+    21300682: SNES - Super Mario World - Tileset_341
+    21300684: SNES - Super Mario World - Tileset_342
+    21300686: SNES - Super Mario World - Tileset_343
+    21300688: SNES - Super Mario World - Tileset_344
+    21300690: SNES - Super Mario World - Tileset_345
+    21300692: SNES - Super Mario World - Tileset_346
+    21300694: SNES - Super Mario World - Tileset_347
+    21300696: SNES - Super Mario World - Tileset_348
+    21300698: SNES - Super Mario World - Tileset_349
+    21300700: SNES - Super Mario World - Tileset_350
+    21300702: SNES - Super Mario World - Tileset_351
+    21300704: SNES - Super Mario World - Tileset_352
+    21300706: SNES - Super Mario World - Tileset_353
+    21300708: SNES - Super Mario World - Tileset_354
+    21300710: SNES - Super Mario World - Tileset_355
+    21300712: SNES - Super Mario World - Tileset_356
+    21300714: SNES - Super Mario World - Tileset_357
+    21300716: SNES - Super Mario World - Tileset_358
+    21300718: SNES - Super Mario World - Tileset_359
+    21300720: SNES - Super Mario World - Tileset_360
+    21300722: SNES - Super Mario World - Tileset_361
+    21300724: SNES - Super Mario World - Tileset_362
+    21300726: SNES - Super Mario World - Tileset_363
+    21300728: SNES - Super Mario World - Tileset_364
+    21300730: SNES - Super Mario World - Tileset_365
+    21300732: SNES - Super Mario World - Tileset_366
+    21300734: SNES - Super Mario World - Tileset_367
+    21300736: SNES - Super Mario World - Tileset_368
+    21300738: SNES - Super Mario World - Tileset_369
+    21300740: SNES - Super Mario World - Tileset_370
+    21300742: SNES - Super Mario World - Tileset_371
+    21300744: SNES - Super Mario World - Tileset_372
+    21300746: SNES - Super Mario World - Tileset_373
+    21300748: SNES - Super Mario World - Tileset_374
+    21300750: SNES - Super Mario World - Tileset_375
+    21300752: SNES - Super Mario World - Tileset_376
+    21300754: SNES - Super Mario World - Tileset_377
+    21300756: SNES - Super Mario World - Tileset_378
+    21300758: SNES - Super Mario World - Tileset_379
+    21300760: SNES - Super Mario World - Tileset_380
+    21300762: SNES - Super Mario World - Tileset_381
+    21300764: SNES - Super Mario World - Tileset_382
+    21300766: SNES - Super Mario World - Tileset_383
+    21300768: SNES - Super Mario World - Tileset_384
+    21300770: SNES - Super Mario World - Tileset_385
+    21300772: SNES - Super Mario World - Tileset_386
+    21300774: SNES - Super Mario World - Tileset_387
+    21300776: SNES - Super Mario World - Tileset_388
+    21300778: SNES - Super Mario World - Tileset_389
+    21300780: SNES - Super Mario World - Tileset_390
+    21300782: SNES - Super Mario World - Tileset_391
+    21300784: SNES - Super Mario World - Tileset_392
+    21300786: SNES - Super Mario World - Tileset_393
+    21300788: SNES - Super Mario World - Tileset_394
+    21300790: SNES - Super Mario World - Tileset_395
+    21300792: SNES - Super Mario World - Tileset_396
+    21300794: SNES - Super Mario World - Tileset_397
+    21300796: SNES - Super Mario World - Tileset_398
+    21300798: SNES - Super Mario World - Tileset_399
+    21300800: SNES - Super Mario World - Tileset_400
+    21300802: SNES - Super Mario World - Tileset_401
+    21300804: SNES - Super Mario World - Tileset_402
+    21300806: SNES - Super Mario World - Tileset_403
+    21300808: SNES - Super Mario World - Tileset_404
+    21300810: SNES - Super Mario World - Tileset_405
+    21300812: SNES - Super Mario World - Tileset_406
+    21300814: SNES - Super Mario World - Tileset_407
+    21300816: SNES - Super Mario World - Tileset_408
+    21300818: SNES - Super Mario World - Tileset_409
+    21300820: SNES - Super Mario World - Tileset_410
+    21300822: SNES - Super Mario World - Tileset_411
+    21300824: SNES - Super Mario World - Tileset_412
+    21300826: SNES - Super Mario World - Tileset_413
+    21300828: SNES - Super Mario World - Tileset_414
+    21300830: SNES - Super Mario World - Tileset_415
+    21300832: SNES - Super Mario World - Tileset_416
+    21300834: SNES - Super Mario World - Tileset_417
+    21300836: SNES - Super Mario World - Tileset_418
+    21300838: SNES - Super Mario World - Tileset_419
+    21300840: SNES - Super Mario World - Tileset_420
+    21300842: SNES - Super Mario World - Tileset_421
+    21300844: SNES - Super Mario World - Tileset_422
+    21300846: SNES - Super Mario World - Tileset_423
+    21300848: SNES - Super Mario World - Tileset_424
+    21300850: SNES - Super Mario World - Tileset_425
+    21300852: SNES - Super Mario World - Tileset_426
+    21300854: SNES - Super Mario World - Tileset_427
+    21300856: SNES - Super Mario World - Tileset_428
+    21300858: SNES - Super Mario World - Tileset_429
+    21300860: SNES - Super Mario World - Tileset_430
+    21300862: SNES - Super Mario World - Tileset_431
+    21300864: SNES - Super Mario World - Tileset_432
+    21300866: SNES - Super Mario World - Tileset_433
+    21300868: SNES - Super Mario World - Tileset_434
+    21300870: SNES - Super Mario World - Tileset_435
+    21300872: SNES - Super Mario World - Tileset_436
+    21300874: SNES - Super Mario World - Tileset_437
+    21300876: SNES - Super Mario World - Tileset_438
+    21300878: SNES - Super Mario World - Tileset_439
+    21300880: SNES - Super Mario World - Tileset_440
+    21300882: SNES - Super Mario World - Tileset_441
+    21300884: SNES - Super Mario World - Tileset_442
+    21300886: SNES - Super Mario World - Tileset_443
+    21300888: SNES - Super Mario World - Tileset_444
+    21300890: SNES - Super Mario World - Tileset_445
+    21300892: SNES - Super Mario World - Tileset_446
+    21300894: SNES - Super Mario World - Tileset_447
+    21300896: SNES - Super Mario World - Tileset_448
+    21300898: SNES - Super Mario World - Tileset_449
+    21300900: SNES - Super Mario World - Tileset_450
+    21300902: SNES - Super Mario World - Tileset_451
+    21300904: SNES - Super Mario World - Tileset_452
+    21300906: SNES - Super Mario World - Tileset_453
+    21300908: SNES - Super Mario World - Tileset_454
+    21300910: SNES - Super Mario World - Tileset_455
+    21300912: SNES - Super Mario World - Tileset_456
+    21300914: SNES - Super Mario World - Tileset_457
+    21300916: SNES - Super Mario World - Tileset_458
+    21300918: SNES - Super Mario World - Tileset_459
+    21300920: SNES - Super Mario World - Tileset_460
+    21300922: SNES - Super Mario World - Tileset_461
+    21300924: SNES - Super Mario World - Tileset_462
+    21300926: SNES - Super Mario World - Tileset_463
+    21300928: SNES - Super Mario World - Tileset_464
+    21300930: SNES - Super Mario World - Tileset_465
+    21300932: SNES - Super Mario World - Tileset_466
+    21300934: SNES - Super Mario World - Tileset_467
+    21300936: SNES - Super Mario World - Tileset_468
+    21300938: SNES - Super Mario World - Tileset_469
+    21300940: SNES - Super Mario World - Tileset_470
+    21300942: SNES - Super Mario World - Tileset_471
+    21300944: SNES - Super Mario World - Tileset_472
+    21300946: SNES - Super Mario World - Tileset_473
+    21300948: SNES - Super Mario World - Tileset_474
+    21300950: SNES - Super Mario World - Tileset_475
+    21300952: SNES - Super Mario World - Tileset_476
+    21300954: SNES - Super Mario World - Tileset_477
+    21300956: SNES - Super Mario World - Tileset_478
+    21300958: SNES - Super Mario World - Tileset_479
+    21300960: SNES - Super Mario World - Tileset_480
+    21300962: SNES - Super Mario World - Tileset_481
+    21300964: SNES - Super Mario World - Tileset_482
+    21300966: SNES - Super Mario World - Tileset_483
+    21300968: SNES - Super Mario World - Tileset_484
+    21300970: SNES - Super Mario World - Tileset_485
+    21300972: SNES - Super Mario World - Tileset_486
+    21300974: SNES - Super Mario World - Tileset_487
+    21300976: SNES - Super Mario World - Tileset_488
+    21300978: SNES - Super Mario World - Tileset_489
+    21300980: SNES - Super Mario World - Tileset_490
+    21300982: SNES - Super Mario World - Tileset_491
+    21300984: SNES - Super Mario World - Tileset_492
+    21300986: SNES - Super Mario World - Tileset_493
+    21300988: SNES - Super Mario World - Tileset_494
+    21300990: SNES - Super Mario World - Tileset_495
+    21300992: SNES - Super Mario World - Tileset_496
+    21300994: SNES - Super Mario World - Tileset_497
+    21300996: SNES - Super Mario World - Tileset_498
+    21300998: SNES - Super Mario World - Tileset_499
+    21301000: SNES - Super Mario World - Tileset_500
+    21301002: SNES - Super Mario World - Tileset_501
+    21301004: SNES - Super Mario World - Tileset_502
+    21301006: SNES - Super Mario World - Tileset_503
+    21301008: SNES - Super Mario World - Tileset_504
+    21301010: SNES - Super Mario World - Tileset_505
+    21301012: SNES - Super Mario World - Tileset_506
+    21301014: SNES - Super Mario World - Tileset_507
+    21301016: SNES - Super Mario World - Tileset_508
+    21301018: SNES - Super Mario World - Tileset_509
+    21301020: SNES - Super Mario World - Tileset_510
+    21301022: SNES - Super Mario World - Tileset_511
+    21301024: SNES - Super Mario World - Tileset_512
+    21301026: SNES - Super Mario World - Tileset_513
+    21301028: SNES - Super Mario World - Tileset_514
+    21301030: SNES - Super Mario World - Tileset_515
+    21301032: SNES - Super Mario World - Tileset_516
+    21301034: SNES - Super Mario World - Tileset_517
+    21301036: SNES - Super Mario World - Tileset_518
+    21301038: SNES - Super Mario World - Tileset_519
+    21301040: SNES - Super Mario World - Tileset_520
+    21301042: SNES - Super Mario World - Tileset_521
+    21301044: SNES - Super Mario World - Tileset_522
+    21301046: SNES - Super Mario World - Tileset_523
+    21301048: SNES - Super Mario World - Tileset_524
+    21301050: SNES - Super Mario World - Tileset_525
+    21301052: SNES - Super Mario World - Tileset_526
+    21301054: SNES - Super Mario World - Tileset_527
+    21301056: SNES - Super Mario World - Tileset_528
+    21301058: SNES - Super Mario World - Tileset_529
+    21301060: SNES - Super Mario World - Tileset_530
+    21301062: SNES - Super Mario World - Tileset_531
+    21301064: SNES - Super Mario World - Tileset_532
+    21301066: SNES - Super Mario World - Tileset_533
+    21301068: SNES - Super Mario World - Tileset_534
+    21301070: SNES - Super Mario World - Tileset_535
+    21301072: SNES - Super Mario World - Tileset_536
+    21301074: SNES - Super Mario World - Tileset_537
+    21301076: SNES - Super Mario World - Tileset_538
+    21301078: SNES - Super Mario World - Tileset_539
+    21301080: SNES - Super Mario World - Tileset_540
+    21301082: SNES - Super Mario World - Tileset_541
+    21301084: SNES - Super Mario World - Tileset_542
+    21301086: SNES - Super Mario World - Tileset_543
+    21301088: SNES - Super Mario World - Tileset_544
+    21301090: SNES - Super Mario World - Tileset_545
+    21301092: SNES - Super Mario World - Tileset_546
+    21301094: SNES - Super Mario World - Tileset_547
+    21301096: SNES - Super Mario World - Tileset_548
+    21301098: SNES - Super Mario World - Tileset_549
+    21301100: SNES - Super Mario World - Tileset_550
+    21301102: SNES - Super Mario World - Tileset_551
+    21301104: SNES - Super Mario World - Tileset_552
+    21301106: SNES - Super Mario World - Tileset_553
+    21301108: SNES - Super Mario World - Tileset_554
+    21301110: SNES - Super Mario World - Tileset_555
+    21301112: SNES - Super Mario World - Tileset_556
+    21301114: SNES - Super Mario World - Tileset_557
+    21301116: SNES - Super Mario World - Tileset_558
+    21301118: SNES - Super Mario World - Tileset_559
+    21301120: SNES - Super Mario World - Tileset_560
+    21301122: SNES - Super Mario World - Tileset_561
+    21301124: SNES - Super Mario World - Tileset_562
+    21301126: SNES - Super Mario World - Tileset_563
+    21301128: SNES - Super Mario World - Tileset_564
+    21301130: SNES - Super Mario World - Tileset_565
+    21301132: SNES - Super Mario World - Tileset_566
+    21301134: SNES - Super Mario World - Tileset_567
+    21301136: SNES - Super Mario World - Tileset_568
+    21301138: SNES - Super Mario World - Tileset_569
+    21301140: SNES - Super Mario World - Tileset_570
+    21301142: SNES - Super Mario World - Tileset_571
+    21301144: SNES - Super Mario World - Tileset_572
+    21301146: SNES - Super Mario World - Tileset_573
+    21301148: SNES - Super Mario World - Tileset_574
+    21301150: SNES - Super Mario World - Tileset_575
+    21301152: SNES - Super Mario World - Tileset_576
+    21301154: SNES - Super Mario World - Tileset_577
+    21301156: SNES - Super Mario World - Tileset_578
+    21301158: SNES - Super Mario World - Tileset_579
+    21301160: SNES - Super Mario World - Tileset_580
+    21301162: SNES - Super Mario World - Tileset_581
+    21301164: SNES - Super Mario World - Tileset_582
+    21301166: SNES - Super Mario World - Tileset_583
+    21301168: SNES - Super Mario World - Tileset_584
+    21301170: SNES - Super Mario World - Tileset_585
+    21301172: SNES - Super Mario World - Tileset_586
+    21301174: SNES - Super Mario World - Tileset_587
+    21301176: SNES - Super Mario World - Tileset_588
+    21301178: SNES - Super Mario World - Tileset_589
+    21301180: SNES - Super Mario World - Tileset_590
+    21301182: SNES - Super Mario World - Tileset_591
+    21301184: SNES - Super Mario World - Tileset_592
+    21301186: SNES - Super Mario World - Tileset_593
+    21301188: SNES - Super Mario World - Tileset_594
+    21301190: SNES - Super Mario World - Tileset_595
+    21301192: SNES - Super Mario World - Tileset_596
+    21301194: SNES - Super Mario World - Tileset_597
+    21301196: SNES - Super Mario World - Tileset_598
+    21301198: SNES - Super Mario World - Tileset_599
+    21301200: SNES - Super Mario World - Tileset_600
+    21301202: SNES - Super Mario World - Tileset_601
+    21301204: SNES - Super Mario World - Tileset_602
+    21301206: SNES - Super Mario World - Tileset_603
+    21301208: SNES - Super Mario World - Tileset_604
+    21301210: SNES - Super Mario World - Tileset_605
+    21301212: SNES - Super Mario World - Tileset_606
+    21301214: SNES - Super Mario World - Tileset_607
+    21301216: SNES - Super Mario World - Tileset_608
+    21301218: SNES - Super Mario World - Tileset_609
+    21301220: SNES - Super Mario World - Tileset_610
+    21301222: SNES - Super Mario World - Tileset_611
+    21301224: SNES - Super Mario World - Tileset_612
+    21301226: SNES - Super Mario World - Tileset_613
+    21301228: SNES - Super Mario World - Tileset_614
+    21301230: SNES - Super Mario World - Tileset_615
+    21301232: SNES - Super Mario World - Tileset_616
+    21301234: SNES - Super Mario World - Tileset_617
+    21301236: SNES - Super Mario World - Tileset_618
+    21301238: SNES - Super Mario World - Tileset_619
+    21301240: SNES - Super Mario World - Tileset_620
+    21301242: SNES - Super Mario World - Tileset_621
+    21301244: SNES - Super Mario World - Tileset_622
+    21301246: SNES - Super Mario World - Tileset_623
+    21301248: SNES - Super Mario World - Tileset_624
+    21301250: SNES - Super Mario World - Tileset_625
+    21301252: SNES - Super Mario World - Tileset_626
+    21301254: SNES - Super Mario World - Tileset_627
+    21301256: SNES - Super Mario World - Tileset_628
+    21301258: SNES - Super Mario World - Tileset_629
+    21301260: SNES - Super Mario World - Tileset_630
+    21301262: SNES - Super Mario World - Tileset_631
+    21301264: SNES - Super Mario World - Tileset_632
+    21301266: SNES - Super Mario World - Tileset_633
+    21301268: SNES - Super Mario World - Tileset_634
+    21301270: SNES - Super Mario World - Tileset_635
+    21301272: SNES - Super Mario World - Tileset_636
+    21301274: SNES - Super Mario World - Tileset_637
+    21301276: SNES - Super Mario World - Tileset_638
+    21301278: SNES - Super Mario World - Tileset_639
+    21301280: SNES - Super Mario World - Tileset_640
+    21301282: SNES - Super Mario World - Tileset_641
+    21301284: SNES - Super Mario World - Tileset_642
+    21301286: SNES - Super Mario World - Tileset_643
+    21301288: SNES - Super Mario World - Tileset_644
+    21301290: SNES - Super Mario World - Tileset_645
+    21301292: SNES - Super Mario World - Tileset_646
+    21301294: SNES - Super Mario World - Tileset_647
+    21301296: SNES - Super Mario World - Tileset_648
+    21301298: SNES - Super Mario World - Tileset_649
+    21301300: SNES - Super Mario World - Tileset_650
+    21301302: SNES - Super Mario World - Tileset_651
+    21301304: SNES - Super Mario World - Tileset_652
+    21301306: SNES - Super Mario World - Tileset_653
+    21301308: SNES - Super Mario World - Tileset_654
+    21301310: SNES - Super Mario World - Tileset_655
+    21301312: SNES - Super Mario World - Tileset_656
+    21301314: SNES - Super Mario World - Tileset_657
+    21301316: SNES - Super Mario World - Tileset_658
+    21301318: SNES - Super Mario World - Tileset_659
+    21301320: SNES - Super Mario World - Tileset_660
+    21301322: SNES - Super Mario World - Tileset_661
+    21301324: SNES - Super Mario World - Tileset_662
+    21301326: SNES - Super Mario World - Tileset_663
+    21301328: SNES - Super Mario World - Tileset_664
+    21301330: SNES - Super Mario World - Tileset_665
+    21301332: SNES - Super Mario World - Tileset_666
+    21301334: SNES - Super Mario World - Tileset_667
+    21301336: SNES - Super Mario World - Tileset_668
+    21301338: SNES - Super Mario World - Tileset_669
+    21301340: SNES - Super Mario World - Tileset_670
+    21301342: SNES - Super Mario World - Tileset_671
+    21301344: SNES - Super Mario World - Tileset_672
+    21301346: SNES - Super Mario World - Tileset_673
+    21301348: SNES - Super Mario World - Tileset_674
+    21301350: SNES - Super Mario World - Tileset_675
+    21301352: SNES - Super Mario World - Tileset_676
+    21301354: SNES - Super Mario World - Tileset_677
+    21301356: SNES - Super Mario World - Tileset_678
+    21301358: SNES - Super Mario World - Tileset_679
+    21301360: SNES - Super Mario World - Tileset_680
+    21301362: SNES - Super Mario World - Tileset_681
+    21301364: SNES - Super Mario World - Tileset_682
+    21301366: SNES - Super Mario World - Tileset_683
+    21301368: SNES - Super Mario World - Tileset_684
+    21301370: SNES - Super Mario World - Tileset_685
+    21301372: SNES - Super Mario World - Tileset_686
+    21301374: SNES - Super Mario World - Tileset_687
+    21301376: SNES - Super Mario World - Tileset_688
+    21301378: SNES - Super Mario World - Tileset_689
+    21301380: SNES - Super Mario World - Tileset_690
+    21301382: SNES - Super Mario World - Tileset_691
+    21301384: SNES - Super Mario World - Tileset_692
+    21301386: SNES - Super Mario World - Tileset_693
+    21301388: SNES - Super Mario World - Tileset_694
+    21301390: SNES - Super Mario World - Tileset_695
+    21301392: SNES - Super Mario World - Tileset_696
+    21301394: SNES - Super Mario World - Tileset_697
+    21301396: SNES - Super Mario World - Tileset_698
+    21301398: SNES - Super Mario World - Tileset_699
+    21301400: SNES - Super Mario World - Tileset_700
+    21301402: SNES - Super Mario World - Tileset_701
+    21301404: SNES - Super Mario World - Tileset_702
+    21301406: SNES - Super Mario World - Tileset_703
+    21301408: SNES - Super Mario World - Tileset_704
+    21301410: SNES - Super Mario World - Tileset_705
+    21301412: SNES - Super Mario World - Tileset_706
+    21301414: SNES - Super Mario World - Tileset_707
+    21301416: SNES - Super Mario World - Tileset_708
+    21301418: SNES - Super Mario World - Tileset_709
+    21301420: SNES - Super Mario World - Tileset_710
+    21301422: SNES - Super Mario World - Tileset_711
+    21301424: SNES - Super Mario World - Tileset_712
+    21301426: SNES - Super Mario World - Tileset_713
+    21301428: SNES - Super Mario World - Tileset_714
+    21301430: SNES - Super Mario World - Tileset_715
+    21301432: SNES - Super Mario World - Tileset_716
+    21301434: SNES - Super Mario World - Tileset_717
+    21301436: SNES - Super Mario World - Tileset_718
+    21301438: SNES - Super Mario World - Tileset_719
+    21301440: SNES - Super Mario World - Tileset_720
+    21301442: SNES - Super Mario World - Tileset_721
+    21301444: SNES - Super Mario World - Tileset_722
+    21301446: SNES - Super Mario World - Tileset_723
+    21301448: SNES - Super Mario World - Tileset_724
+    21301450: SNES - Super Mario World - Tileset_725
+    21301452: SNES - Super Mario World - Tileset_726
+    21301454: SNES - Super Mario World - Tileset_727
+    21301456: SNES - Super Mario World - Tileset_728
+    21301458: SNES - Super Mario World - Tileset_729
+    21301460: SNES - Super Mario World - Tileset_730
+    21301462: SNES - Super Mario World - Tileset_731
+    21301464: SNES - Super Mario World - Tileset_732
+    21301466: SNES - Super Mario World - Tileset_733
+    21301468: SNES - Super Mario World - Tileset_734
+    21301470: SNES - Super Mario World - Tileset_735
+    21301472: SNES - Super Mario World - Tileset_736
+    21301474: SNES - Super Mario World - Tileset_737
+    21301476: SNES - Super Mario World - Tileset_738
+    21301478: SNES - Super Mario World - Tileset_739
+    21301480: SNES - Super Mario World - Tileset_740
+    21301482: SNES - Super Mario World - Tileset_741
+    21301484: SNES - Super Mario World - Tileset_742
+    21301486: SNES - Super Mario World - Tileset_743
+    21301488: SNES - Super Mario World - Tileset_744
+  serializedVersion: 2
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    linearTexture: 0
+    correctGamma: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 0
+  cubemapConvolution: 0
+  cubemapConvolutionSteps: 7
+  cubemapConvolutionExponent: 1.5
+  seamlessCubemap: 0
+  textureFormat: -3
+  maxTextureSize: 2048
+  textureSettings:
+    filterMode: -1
+    aniso: 16
+    mipBias: -1
+    wrapMode: 1
+  nPOTScale: 0
+  lightmap: 0
+  rGBM: 0
+  compressionQuality: 50
+  allowsAlphaSplitting: 0
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spritePixelsToUnits: 100
+  alphaIsTransparency: 1
+  textureType: 8
+  buildTargetSettings: []
+  spriteSheet:
+    sprites:
+    - name: SNES - Super Mario World - Tileset_10
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 559
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: SNES - Super Mario World - Tileset_11
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 560
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: SNES - Super Mario World - Tileset_12
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 560
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: SNES - Super Mario World - Tileset_47
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 545
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: SNES - Super Mario World - Tileset_48
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 545
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: SNES - Super Mario World - Tileset_49
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 545
+        width: 6
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: SNES - Super Mario World - Tileset_50
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 545
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: SNES - Super Mario World - Tileset_51
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 542
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: SNES - Super Mario World - Tileset_52
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 543
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: SNES - Super Mario World - Tileset_53
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 543
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: SNES - Super Mario World - Tileset_54
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 543
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: SNES - Super Mario World - Tileset_72
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 525
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: SNES - Super Mario World - Tileset_90
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 521
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: SNES - Super Mario World - Tileset_135
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 493
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: SNES - Super Mario World - Tileset_162
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 476
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: SNES - Super Mario World - Tileset_194
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 445
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: SNES - Super Mario World - Tileset_232
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 427
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: SNES - Super Mario World - Tileset_233
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 427
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: SNES - Super Mario World - Tileset_234
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 425
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: SNES - Super Mario World - Tileset_235
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 425
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: SNES - Super Mario World - Tileset_236
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 425
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: SNES - Super Mario World - Tileset_237
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 425
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: SNES - Super Mario World - Tileset_250
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 409
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: SNES - Super Mario World - Tileset_251
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 411
+        width: 16
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: SNES - Super Mario World - Tileset_252
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 415
+        width: 16
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: SNES - Super Mario World - Tileset_253
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 412
+        width: 16
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: SNES - Super Mario World - Tileset_254
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 410
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: SNES - Super Mario World - Tileset_255
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 410
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: SNES - Super Mario World - Tileset_256
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 409
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: SNES - Super Mario World - Tileset_257
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 409
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: SNES - Super Mario World - Tileset_267
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 392
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: SNES - Super Mario World - Tileset_268
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 392
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: SNES - Super Mario World - Tileset_269
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 392
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: SNES - Super Mario World - Tileset_270
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 392
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: SNES - Super Mario World - Tileset_271
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 393
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: SNES - Super Mario World - Tileset_272
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 393
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: SNES - Super Mario World - Tileset_273
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 392
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: SNES - Super Mario World - Tileset_274
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 392
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: SNES - Super Mario World - Tileset_297
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 376
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: SNES - Super Mario World - Tileset_298
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 376
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: SNES - Super Mario World - Tileset_299
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 375
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: SNES - Super Mario World - Tileset_300
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 375
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: SNES - Super Mario World - Tileset_303
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 338
+        width: 32
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 13, y: 24}
+        - {x: -16, y: -5}
+        - {x: -16, y: -24}
+        - {x: 16, y: -24}
+        - {x: 16, y: 24}
+    - name: SNES - Super Mario World - Tileset_304
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 371
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: SNES - Super Mario World - Tileset_305
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 371
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: SNES - Super Mario World - Tileset_306
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 371
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: SNES - Super Mario World - Tileset_314
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 352
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: SNES - Super Mario World - Tileset_319
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 359
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: SNES - Super Mario World - Tileset_320
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 359
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: SNES - Super Mario World - Tileset_321
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 358
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: SNES - Super Mario World - Tileset_322
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 358
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: SNES - Super Mario World - Tileset_327
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 354
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: SNES - Super Mario World - Tileset_328
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 354
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: SNES - Super Mario World - Tileset_329
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 354
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: SNES - Super Mario World - Tileset_341
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 343
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: SNES - Super Mario World - Tileset_342
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 343
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: SNES - Super Mario World - Tileset_343
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 341
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: SNES - Super Mario World - Tileset_344
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 341
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: SNES - Super Mario World - Tileset_347
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 337
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: SNES - Super Mario World - Tileset_348
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 337
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: SNES - Super Mario World - Tileset_349
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 337
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: SNES - Super Mario World - Tileset_364
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 325
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: SNES - Super Mario World - Tileset_365
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 325
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: SNES - Super Mario World - Tileset_366
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 289
+        width: 32
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -16, y: 24}
+        - {x: -16, y: -24}
+        - {x: 16, y: -24}
+        - {x: 16, y: -5}
+        - {x: -13, y: 24}
+    - name: SNES - Super Mario World - Tileset_367
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 320
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: SNES - Super Mario World - Tileset_368
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 320
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: SNES - Super Mario World - Tileset_369
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 320
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: SNES - Super Mario World - Tileset_386
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 303
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: SNES - Super Mario World - Tileset_387
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 303
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: SNES - Super Mario World - Tileset_388
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 303
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: SNES - Super Mario World - Tileset_405
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 286
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: SNES - Super Mario World - Tileset_406
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 286
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: SNES - Super Mario World - Tileset_407
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 286
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: SNES - Super Mario World - Tileset_427
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 252
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: SNES - Super Mario World - Tileset_429
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 259
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: SNES - Super Mario World - Tileset_430
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 259
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: SNES - Super Mario World - Tileset_431
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 259
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: SNES - Super Mario World - Tileset_432
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 259
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: SNES - Super Mario World - Tileset_447
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 242
+        width: 32
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: SNES - Super Mario World - Tileset_448
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 242
+        width: 32
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: SNES - Super Mario World - Tileset_449
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 242
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: SNES - Super Mario World - Tileset_450
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 242
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: SNES - Super Mario World - Tileset_455
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 236
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: SNES - Super Mario World - Tileset_466
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 225
+        width: 32
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: SNES - Super Mario World - Tileset_467
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 225
+        width: 32
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: SNES - Super Mario World - Tileset_468
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 225
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: SNES - Super Mario World - Tileset_469
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 225
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: SNES - Super Mario World - Tileset_492
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 208
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: SNES - Super Mario World - Tileset_493
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 208
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: SNES - Super Mario World - Tileset_524
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 172
+        width: 48
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -14, y: 16}
+        - {x: -24, y: 4}
+        - {x: -24, y: -6}
+        - {x: -13, y: -16}
+        - {x: 24, y: -16}
+        - {x: 24, y: -13}
+        - {x: 0, y: 16}
+    - name: SNES - Super Mario World - Tileset_525
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 191
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: SNES - Super Mario World - Tileset_526
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 191
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: SNES - Super Mario World - Tileset_581
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 156
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: SNES - Super Mario World - Tileset_582
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 156
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: SNES - Super Mario World - Tileset_583
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 156
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: SNES - Super Mario World - Tileset_584
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 156
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: SNES - Super Mario World - Tileset_621
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 138
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: SNES - Super Mario World - Tileset_622
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 138
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: SNES - Super Mario World - Tileset_623
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 138
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: SNES - Super Mario World - Tileset_624
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 138
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: SNES - Super Mario World - Tileset_625
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 138
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: SNES - Super Mario World - Tileset_626
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 138
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: SNES - Super Mario World - Tileset_646
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 121
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: SNES - Super Mario World - Tileset_647
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 121
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: SNES - Super Mario World - Tileset_665
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 104
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: SNES - Super Mario World - Tileset_666
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 104
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: SNES - Super Mario World - Tileset_705
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 40
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: SNES - Super Mario World - Tileset_363
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 308
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: SNES - Super Mario World - Tileset_5
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 476
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    outline: []
+  spritePackingTag: 
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

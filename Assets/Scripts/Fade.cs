@@ -1,0 +1,30 @@
+﻿using UnityEngine;
+using System.Collections;
+
+public class Fade : MonoBehaviour {
+
+	private	Renderer	fadeRenderer;
+	public	float		fadeSpeed;
+
+	void Start () {
+		fadeRenderer = GetComponent<Renderer> ();
+		StartCoroutine ("fadeOut");
+	}
+
+	public void doFade()
+	{
+		StartCoroutine ("fadeOut");
+
+	}
+
+	private IEnumerator fadeOut()
+	{
+		for (float f = 1f; f>= 0; f-= fadeSpeed)
+		{
+			Color c = fadeRenderer.material.color;
+			c.a = f;
+			fadeRenderer.material.color = c;
+			yield return null;
+		}
+	}
+}
